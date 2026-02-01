@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body {
+    @apply antialiased;
+}
+
+/* Fix for potential z-index issues */
+section {
+    @apply relative;
+}
